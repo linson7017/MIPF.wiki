@@ -1,0 +1,2 @@
+Welcome to the MIPF wiki!
+ The purpose of this project is to build a framework to intergrate the medical image processing algorithms in normal times. The the visualization and interaction mainly depend on MITK framwork([MITK](http://mitk.org/wiki/MITK)). The application construction is based on another Qt based framework([QtFramework](https://github.com/linson7017/qtframework)) which uses xml(qtframework) and command mode (qfmain) to deal with UI building and message handling.
